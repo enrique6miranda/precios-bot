@@ -1,0 +1,260 @@
+{
+  "walmart_sv_walmartsvwm4382_W4382": {
+    "name": "Walmart Escalón (walmartsvwm4382)",
+    "base_url": "https://www.walmart.com.sv",
+    "seller_id": "walmartsvwm4382",
+    "multi_seller": true
+  },
+  "walmart_sv_walmartsvsp568_W568": {
+    "name": "Despensa Don Juan Escalón (walmartsvsp568)",
+    "base_url": "https://www.walmart.com.sv",
+    "seller_id": "walmartsvsp568",
+    "multi_seller": true
+  },
+  "walmart_sv_walmartsvwm4132_W4132": {
+    "name": "Walmart Constitución (walmartsvwm4132)",
+    "base_url": "https://www.walmart.com.sv",
+    "seller_id": "walmartsvwm4132",
+    "multi_seller": true
+  },
+  "walmart_sv_walmartsvbo4260_W4260": {
+    "name": "Bodega  San Marcos (walmartsvbo4260)",
+    "base_url": "https://www.walmart.com.sv",
+    "seller_id": "walmartsvbo4260",
+    "multi_seller": true
+  },
+  "walmart_sv_walmartsvwm775_W775": {
+    "name": "Walmart Santa Elena (walmartsvwm775)",
+    "base_url": "https://www.walmart.com.sv",
+    "seller_id": "walmartsvwm775",
+    "multi_seller": true
+  },
+  "walmart_sv_walmartsvwm539_W539": {
+    "name": "Walmart Boulevard (walmartsvwm539)",
+    "base_url": "https://www.walmart.com.sv",
+    "seller_id": "walmartsvwm539",
+    "multi_seller": true
+  },
+  "walmart_sv_walmartsvsp572_W572": {
+    "name": "Despensa Don Juan Holanda (walmartsvsp572)",
+    "base_url": "https://www.walmart.com.sv",
+    "seller_id": "walmartsvsp572",
+    "multi_seller": true
+  },
+  "walmart_sv_walmartsvbo4474_W4474": {
+    "name": "Bodega  Prados De Venecia (walmartsvbo4474)",
+    "base_url": "https://www.walmart.com.sv",
+    "seller_id": "walmartsvbo4474",
+    "multi_seller": true
+  },
+  "walmart_sv_walmartsvbo4344_W4344": {
+    "name": "MD TRONCAL DEL NORTE (walmartsvbo4344)",
+    "base_url": "https://www.walmart.com.sv",
+    "seller_id": "walmartsvbo4344",
+    "multi_seller": true
+  },
+  "walmart_sv_walmartsvbo816_W816": {
+    "name": "Bodega  Campos Verdes (walmartsvbo816)",
+    "base_url": "https://www.walmart.com.sv",
+    "seller_id": "walmartsvbo816",
+    "multi_seller": true
+  },
+  "walmart_sv_walmartsvbo731_W731": {
+    "name": "MD SANTA ELENA (walmartsvbo731)",
+    "base_url": "https://www.walmart.com.sv",
+    "seller_id": "walmartsvbo731",
+    "multi_seller": true
+  },
+  "walmart_sv_walmartsvwm825_W825": {
+    "name": "Walmart Santa Ana (walmartsvwm825)",
+    "base_url": "https://www.walmart.com.sv",
+    "seller_id": "walmartsvwm825",
+    "multi_seller": true
+  },
+  "walmart_sv_walmartsvbo4326_W4326": {
+    "name": "Maxi depensa Santa Ana (walmartsvbo4326)",
+    "base_url": "https://www.walmart.com.sv",
+    "seller_id": "walmartsvbo4326",
+    "multi_seller": true
+  },
+  "walmart_sv_walmartsvsp576_W576": {
+    "name": "Despensa Don Juan Santa Ana Palmar (walmartsvsp576)",
+    "base_url": "https://www.walmart.com.sv",
+    "seller_id": "walmartsvsp576",
+    "multi_seller": true
+  },
+  "walmart_sv_walmartsvbo4307_W4307": {
+    "name": "MD SONSONATE (walmartsvbo4307)",
+    "base_url": "https://www.walmart.com.sv",
+    "seller_id": "walmartsvbo4307",
+    "multi_seller": true
+  },
+  "walmart_sv_walmartsvbo1131_W1131": {
+    "name": "MD CHALCHUAPA (walmartsvbo1131)",
+    "base_url": "https://www.walmart.com.sv",
+    "seller_id": "walmartsvbo1131",
+    "multi_seller": true
+  },
+  "walmart_sv_walmartsvbo783_W783": {
+    "name": "MD AHUACHAPÁN (walmartsvbo783)",
+    "base_url": "https://www.walmart.com.sv",
+    "seller_id": "walmartsvbo783",
+    "multi_seller": true
+  },
+  "walmart_sv_walmartsvbo1115_W1115": {
+    "name": "MD SAN MIGUEL ROOSEVELT (walmartsvbo1115)",
+    "base_url": "https://www.walmart.com.sv",
+    "seller_id": "walmartsvbo1115",
+    "multi_seller": true
+  },
+  "walmart_sv_walmartsvbo787_W787": {
+    "name": "Bodega  San Miguel Pan (walmartsvbo787)",
+    "base_url": "https://www.walmart.com.sv",
+    "seller_id": "walmartsvbo787",
+    "multi_seller": true
+  },
+  "walmart_sv_walmartsvwm4411_W4411": {
+    "name": "Walmart San Miguel (walmartsvwm4411)",
+    "base_url": "https://www.walmart.com.sv",
+    "seller_id": "walmartsvwm4411",
+    "multi_seller": true
+  },
+  "walmart_sv_walmartsvbo4368_W4368": {
+    "name": "Bodega  Usulutan (walmartsvbo4368)",
+    "base_url": "https://www.walmart.com.sv",
+    "seller_id": "walmartsvbo4368",
+    "multi_seller": true
+  },
+  "maxidespensa_sv_walmartsvwm4382_W4382": {
+    "name": "Walmart Escalón (walmartsvwm4382)",
+    "base_url": "https://www.maxidespensa.com.sv",
+    "seller_id": "walmartsvwm4382",
+    "multi_seller": true
+  },
+  "maxidespensa_sv_walmartsvsp568_W568": {
+    "name": "Despensa Don Juan Escalón (walmartsvsp568)",
+    "base_url": "https://www.maxidespensa.com.sv",
+    "seller_id": "walmartsvsp568",
+    "multi_seller": true
+  },
+  "maxidespensa_sv_walmartsvwm4132_W4132": {
+    "name": "Walmart Constitución (walmartsvwm4132)",
+    "base_url": "https://www.maxidespensa.com.sv",
+    "seller_id": "walmartsvwm4132",
+    "multi_seller": true
+  },
+  "maxidespensa_sv_walmartsvbo4260_W4260": {
+    "name": "Bodega  San Marcos (walmartsvbo4260)",
+    "base_url": "https://www.maxidespensa.com.sv",
+    "seller_id": "walmartsvbo4260",
+    "multi_seller": true
+  },
+  "maxidespensa_sv_walmartsvwm775_W775": {
+    "name": "Walmart Santa Elena (walmartsvwm775)",
+    "base_url": "https://www.maxidespensa.com.sv",
+    "seller_id": "walmartsvwm775",
+    "multi_seller": true
+  },
+  "maxidespensa_sv_walmartsvwm539_W539": {
+    "name": "Walmart Boulevard (walmartsvwm539)",
+    "base_url": "https://www.maxidespensa.com.sv",
+    "seller_id": "walmartsvwm539",
+    "multi_seller": true
+  },
+  "maxidespensa_sv_walmartsvsp572_W572": {
+    "name": "Despensa Don Juan Holanda (walmartsvsp572)",
+    "base_url": "https://www.maxidespensa.com.sv",
+    "seller_id": "walmartsvsp572",
+    "multi_seller": true
+  },
+  "maxidespensa_sv_walmartsvbo4474_W4474": {
+    "name": "Bodega  Prados De Venecia (walmartsvbo4474)",
+    "base_url": "https://www.maxidespensa.com.sv",
+    "seller_id": "walmartsvbo4474",
+    "multi_seller": true
+  },
+  "maxidespensa_sv_walmartsvbo4344_W4344": {
+    "name": "MD TRONCAL DEL NORTE (walmartsvbo4344)",
+    "base_url": "https://www.maxidespensa.com.sv",
+    "seller_id": "walmartsvbo4344",
+    "multi_seller": true
+  },
+  "maxidespensa_sv_walmartsvbo816_W816": {
+    "name": "Bodega  Campos Verdes (walmartsvbo816)",
+    "base_url": "https://www.maxidespensa.com.sv",
+    "seller_id": "walmartsvbo816",
+    "multi_seller": true
+  },
+  "maxidespensa_sv_walmartsvbo731_W731": {
+    "name": "MD SANTA ELENA (walmartsvbo731)",
+    "base_url": "https://www.maxidespensa.com.sv",
+    "seller_id": "walmartsvbo731",
+    "multi_seller": true
+  },
+  "maxidespensa_sv_walmartsvwm825_W825": {
+    "name": "Walmart Santa Ana (walmartsvwm825)",
+    "base_url": "https://www.maxidespensa.com.sv",
+    "seller_id": "walmartsvwm825",
+    "multi_seller": true
+  },
+  "maxidespensa_sv_walmartsvbo4326_W4326": {
+    "name": "Maxi depensa Santa Ana (walmartsvbo4326)",
+    "base_url": "https://www.maxidespensa.com.sv",
+    "seller_id": "walmartsvbo4326",
+    "multi_seller": true
+  },
+  "maxidespensa_sv_walmartsvsp576_W576": {
+    "name": "Despensa Don Juan Santa Ana Palmar (walmartsvsp576)",
+    "base_url": "https://www.maxidespensa.com.sv",
+    "seller_id": "walmartsvsp576",
+    "multi_seller": true
+  },
+  "maxidespensa_sv_walmartsvbo4307_W4307": {
+    "name": "MD SONSONATE (walmartsvbo4307)",
+    "base_url": "https://www.maxidespensa.com.sv",
+    "seller_id": "walmartsvbo4307",
+    "multi_seller": true
+  },
+  "maxidespensa_sv_walmartsvbo1131_W1131": {
+    "name": "MD CHALCHUAPA (walmartsvbo1131)",
+    "base_url": "https://www.maxidespensa.com.sv",
+    "seller_id": "walmartsvbo1131",
+    "multi_seller": true
+  },
+  "maxidespensa_sv_walmartsvbo783_W783": {
+    "name": "MD AHUACHAPÁN (walmartsvbo783)",
+    "base_url": "https://www.maxidespensa.com.sv",
+    "seller_id": "walmartsvbo783",
+    "multi_seller": true
+  },
+  "maxidespensa_sv_walmartsvbo1115_W1115": {
+    "name": "MD SAN MIGUEL ROOSEVELT (walmartsvbo1115)",
+    "base_url": "https://www.maxidespensa.com.sv",
+    "seller_id": "walmartsvbo1115",
+    "multi_seller": true
+  },
+  "maxidespensa_sv_walmartsvbo787_W787": {
+    "name": "Bodega  San Miguel Pan (walmartsvbo787)",
+    "base_url": "https://www.maxidespensa.com.sv",
+    "seller_id": "walmartsvbo787",
+    "multi_seller": true
+  },
+  "maxidespensa_sv_walmartsvwm4411_W4411": {
+    "name": "Walmart San Miguel (walmartsvwm4411)",
+    "base_url": "https://www.maxidespensa.com.sv",
+    "seller_id": "walmartsvwm4411",
+    "multi_seller": true
+  },
+  "maxidespensa_sv_walmartsvbo4368_W4368": {
+    "name": "Bodega  Usulutan (walmartsvbo4368)",
+    "base_url": "https://www.maxidespensa.com.sv",
+    "seller_id": "walmartsvbo4368",
+    "multi_seller": true
+  },
+  "siman_sv": {
+    "name": "Siman SV (Catálogo online)",
+    "base_url": "https://sv.siman.com",
+    "seller_id": "1",
+    "multi_seller": false
+  }
+}

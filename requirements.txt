@@ -1,0 +1,4 @@
+python-telegram-bot>=21.0
+requests>=2.31.0
+opencv-python-headless>=4.9.0
+numpy>=1.26.0
